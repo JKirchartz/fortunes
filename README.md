@@ -62,6 +62,7 @@ or you can combine these with the fortune files already on your system by asking
 * [Tao](tao) quotes compiled by Stefan Stenudd at [Taotastic.com](https://www.taoistic.com/)
 * [Maxims for Revolutionists by George Bernard Shaw](https://www.gutenberg.org/ebooks/26107)
 * [Maxims and Missiles by Nietzsche](https://www.gutenberg.org/ebooks/52263/)
+* [Delphic Maxims](https://en.wikipedia.org/wiki/Delphic_maxims)
 * Many other quotes manualy collected, scraped from [goodreads][4] or [brainyquotes][5], or from random sites with my [page-scraping bookmarklet, found here.][6]
 
 [1]: http://principiadiscordia.com/memebombs/
